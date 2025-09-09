@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.sidebar,
+.mainContent,
+.statusBar {
+  border: 1px solid #333;
+  padding: 15px;
+  border-radius: 5px;
+  margin: 10px;
+}
+.sidebar:hover {
+  outline: 2px solid dodgerblue;
+}
+.statusBar {
+  margin-top: -10px;
+}
